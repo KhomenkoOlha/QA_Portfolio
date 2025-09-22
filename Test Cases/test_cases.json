@@ -1,0 +1,11 @@
+{
+  "title": "Login with Valid Credentials",
+  "preconditions": "User has a registered account",
+  "steps": {
+    "Open the app",
+    "Enter a valid email",
+    "Enter a valid password",
+    "Tap the Login button"
+  },
+  "expected_result": "The user successfully logs into the app and sees the main screen"
+}
