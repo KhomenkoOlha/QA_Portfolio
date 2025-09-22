@@ -1,0 +1,51 @@
+
+  {
+    "title": "App crashes on login with valid credentials",
+    "environment": "iPhone 12 Pro, iOS 18.3.1",
+    "steps_to_reproduce": {
+      "Open the app",
+      "Enter a valid email and password",
+      "Tap the Login button"
+    },
+    "expected_result": "User successfully logs into the app and sees the main screen",
+    "actual_result": "App crashes immediately after tapping Login",
+    "severity": "Critical"
+  },
+  {
+    "title": "Incorrect error message for invalid password",
+    "environment": "iPhone 13 Mini, iOS 18.2",
+    "steps_to_reproduce": {
+      "Open the app",
+      "Enter a valid email",
+      "Enter an invalid password",
+      "Tap the Login button"
+    },
+    "expected_result": "User sees 'Incorrect password' error message",
+    "actual_result": "User sees 'Network error' message instead",
+    "severity": "Major"
+  },
+  {
+    "title": "Forgot Password email not sent",
+    "environment": "Android 14, Samsung Galaxy S21",
+    "steps_to_reproduce": {
+      "Open the app",
+      "Tap 'Forgot Password?' link",
+      "Enter registered email address",
+      "Tap 'Reset Password'"
+    },
+    "expected_result": "User receives a password reset email",
+    "actual_result": "No email is received within 10 minutes",
+    "severity": "Major"
+  },
+  {
+    "title": "Logout button not working",
+    "environment": "iPhone 14, iOS 18.3",
+    "steps_to_reproduce": {
+      "Login to the app",
+      "Go to Settings",
+      "Tap 'Logout' button"
+    },
+    "expected_result": "User is logged out and redirected to login screen",
+    "actual_result": "Nothing happens after tapping Logout button",
+    "severity": "Minor"
+  }
