@@ -8,4 +8,40 @@
     "Tap the Login button"
   },
   "expected_result": "The user successfully logs into the app and sees the main screen"
-}
+},
+
+  {
+    "title": "Login with Invalid Password",
+    "preconditions": "User has a registered account",
+    "steps": {
+      "Open the app",
+      "Enter a valid email",
+      "Enter an invalid password",
+      "Tap the Login button"
+    },
+    "expected_result": "The user sees an error message indicating incorrect password and remains on the login screen"
+  },
+
+  {
+    "title": "Password Reset Request",
+    "preconditions": "User has a registered account with a valid email",
+    "steps": {
+      "Open the app",
+      "Tap on 'Forgot Password?'",
+      "Enter the registered email address",
+      "Tap the 'Reset Password' button"
+    },
+    "expected_result": "The user receives a password reset email and sees a confirmation message in the app"
+  },
+
+  {
+    "title": "Logout from the App",
+    "preconditions": "User is logged into the app",
+    "steps": {
+      "Open the main screen",
+      "Go to the Settings menu",
+      "Tap the 'Logout' button",
+      "Confirm logout"
+    },
+    "expected_result": "The user is logged out and redirected to the login screen"
+  }
